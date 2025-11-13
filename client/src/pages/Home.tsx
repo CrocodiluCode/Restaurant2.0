@@ -113,6 +113,26 @@ export default function Home() {
           </Card>
         </div>
       </section>
+
+      <section className="py-12 px-4 bg-background" data-testid="section-hours">
+        <div className="max-w-4xl mx-auto">
+          <Card className="bg-primary/10 border-primary">
+            <CardContent className="p-8">
+              <h3 className="font-serif text-3xl font-bold text-center mb-6">Deschis:</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-center">
+                <div>
+                  <h4 className="font-semibold text-xl mb-2">Luni - Joi</h4>
+                  <p className="text-lg text-muted-foreground">17:00 - 22:00</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-xl mb-2">Vineri - Duminică</h4>
+                  <p className="text-lg text-muted-foreground">17:00 - 23:00</p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
     </div>
   );
 }
