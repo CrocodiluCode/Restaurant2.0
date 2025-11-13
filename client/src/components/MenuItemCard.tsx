@@ -43,7 +43,7 @@ export default function MenuItemCard({ item }: MenuItemCardProps) {
         <div className="flex items-start justify-between mb-2">
           <h3 className="font-serif text-xl font-semibold" data-testid={`text-name-${item.id}`}>{item.name}</h3>
           <span className="text-lg font-semibold text-primary ml-2" data-testid={`text-price-${item.id}`}>
-            ${item.price}
+            {item.price} lei
           </span>
         </div>
         <p className="text-muted-foreground text-sm mb-3" data-testid={`text-description-${item.id}`}>

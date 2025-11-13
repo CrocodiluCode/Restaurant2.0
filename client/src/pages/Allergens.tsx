@@ -13,9 +13,9 @@ export default function Allergens() {
     <div className="min-h-screen py-12 px-4">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <h1 className="font-serif text-5xl font-bold mb-4" data-testid="text-allergens-title">Allergen Information</h1>
+          <h1 className="font-serif text-5xl font-bold mb-4" data-testid="text-allergens-title">Informații despre Alergeni</h1>
           <p className="text-muted-foreground text-lg">
-            We take food allergies seriously. Please review our allergen guide and inform your server of any dietary restrictions.
+            Luăm în serios alergiile alimentare. Vă rugăm să consultați ghidul nostru de alergeni și să informați ospătarul despre orice restricții alimentare.
           </p>
         </div>
 
@@ -23,10 +23,10 @@ export default function Allergens() {
           <CardContent className="p-6 flex gap-4">
             <AlertCircle className="h-6 w-6 text-accent flex-shrink-0 mt-1" />
             <div>
-              <h3 className="font-semibold mb-2">Important Notice</h3>
+              <h3 className="font-semibold mb-2">Notificare Importantă</h3>
               <p className="text-sm text-muted-foreground">
-                While we make every effort to accommodate dietary restrictions, our kitchen handles various allergens. 
-                Cross-contamination may occur. Please speak with our staff about your specific needs.
+                Deși depunem toate eforturile pentru a acomoda restricțiile dietetice, bucătăria noastră manipulează diverși alergeni. 
+                Poate apărea contaminare încrucișată. Vă rugăm să discutați cu personalul nostru despre nevoile dumneavoastră specifice.
               </p>
             </div>
           </CardContent>
@@ -46,7 +46,7 @@ export default function Allergens() {
                     {category.name}
                   </span>
                   <span className="text-sm text-muted-foreground">
-                    ({category.dishes.length} {category.dishes.length === 1 ? 'dish' : 'dishes'})
+                    ({category.dishes.length} {category.dishes.length === 1 ? 'preparat' : 'preparate'})
                   </span>
                 </div>
               </AccordionTrigger>
@@ -62,7 +62,7 @@ export default function Allergens() {
                   </ul>
                 ) : (
                   <p className="text-muted-foreground italic pl-4">
-                    No dishes currently contain this allergen.
+                    Momentan, niciun preparat nu conține acest alergen.
                   </p>
                 )}
               </AccordionContent>

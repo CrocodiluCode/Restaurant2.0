@@ -3,12 +3,12 @@ import MenuItemCard from '../MenuItemCard';
 export default function MenuItemCardExample() {
   const mockItem = {
     id: 1,
-    name: 'Classic Bruschetta',
-    description: 'Toasted bread topped with fresh tomatoes, basil, garlic, and extra virgin olive oil',
-    price: 12,
-    category: 'Starters' as const,
+    name: 'Bruschetta Clasică',
+    description: 'Pâine prăjită cu roșii proaspete, busuioc, usturoi și ulei de măsline extra virgin',
+    price: 48,
+    category: 'Aperitive' as const,
     image: 'bruschetta',
-    allergens: ['Gluten', 'Garlic'],
+    allergens: ['Gluten', 'Usturoi'],
   };
 
   return (

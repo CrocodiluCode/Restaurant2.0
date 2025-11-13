@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <h3 className="font-serif text-xl font-bold mb-4" data-testid="text-footer-title">Bella Cucina</h3>
             <p className="text-secondary-foreground/80 mb-4">
-              Experience authentic Italian cuisine in a cozy, elegant atmosphere. Fresh ingredients, traditional recipes, modern presentation.
+              Experimentați bucătăria italiană autentică într-o atmosferă primitoare și elegantă. Ingrediente proaspete, rețete tradiționale, prezentare modernă.
             </p>
             <div className="flex gap-3">
               <a href="#" className="hover-elevate active-elevate-2 p-2 rounded-md" data-testid="link-facebook" aria-label="Facebook">
@@ -25,33 +25,33 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-4">Quick Links</h3>
+            <h3 className="font-serif text-lg font-semibold mb-4">Link-uri Rapide</h3>
             <ul className="space-y-2">
               <li>
                 <Link href="/">
                   <a className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-home">
-                    Home
+                    Acasă
                   </a>
                 </Link>
               </li>
               <li>
                 <Link href="/menu">
                   <a className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-menu">
-                    Menu
+                    Meniu
                   </a>
                 </Link>
               </li>
               <li>
                 <Link href="/allergens">
                   <a className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-allergens">
-                    Allergens
+                    Alergeni
                   </a>
                 </Link>
               </li>
               <li>
                 <Link href="/reservations">
                   <a className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-reservations">
-                    Reservations
+                    Rezervări
                   </a>
                 </Link>
               </li>
@@ -66,25 +66,25 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-4">Contact Info</h3>
+            <h3 className="font-serif text-lg font-semibold mb-4">Informații Contact</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 mt-0.5 flex-shrink-0" />
                 <span className="text-secondary-foreground/80" data-testid="text-address">
-                  123 Culinary Lane<br />
-                  New York, NY 10001
+                  Strada Gastronomiei nr. 123<br />
+                  București, România
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 flex-shrink-0" />
-                <a href="tel:+12125551234" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors" data-testid="link-phone">
-                  (212) 555-1234
+                <a href="tel:+40212345678" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors" data-testid="link-phone">
+                  +40 21 234 5678
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 flex-shrink-0" />
-                <a href="mailto:info@bellacucina.com" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors" data-testid="link-email">
-                  info@bellacucina.com
+                <a href="mailto:contact@bellacucina.ro" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors" data-testid="link-email">
+                  contact@bellacucina.ro
                 </a>
               </li>
             </ul>
@@ -92,7 +92,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-secondary-foreground/20 text-center text-secondary-foreground/70">
-          <p data-testid="text-copyright">&copy; {new Date().getFullYear()} Bella Cucina. All rights reserved.</p>
+          <p data-testid="text-copyright">&copy; {new Date().getFullYear()} Bella Cucina. Toate drepturile rezervate.</p>
         </div>
       </div>
     </footer>
