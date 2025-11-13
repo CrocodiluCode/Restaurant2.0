@@ -1,0 +1,93 @@
+Create a complete, multi-page front-end restaurant website using React + Vite + Tailwind CSS.
+
+This should be a fully client-side project (frontend only) — no backend or database required.
+
+Project Requirements:
+
+Framework: React (with React Router DOM for navigation)
+
+Styling: Tailwind CSS
+
+Structure: Components organized under /src/components, pages under /src/pages
+
+Responsive: Works seamlessly on mobile, tablet, and desktop
+
+Color palette: Cozy and welcoming — warm beige, brown, soft gold, and muted red tones
+
+Typography: Elegant serif for headers, clean sans-serif for body text
+
+Animations: Gentle fade-ins or hover transitions using Tailwind utilities or Framer Motion
+
+Navigation:
+
+Persistent navbar at the top with links to: Home | Menu | Allergens | Reservations | Contact
+
+Footer with contact info, quick links, and social icons
+
+Pages:
+
+Home Page:
+
+Hero section with restaurant name, tagline, and cozy background image
+
+“Quick Menu” preview with a few featured dishes (image, name, price)
+
+Short “About Us” paragraph
+
+Buttons linking to Menu and Reservations pages
+
+Menu Page:
+
+Full list of all items (food and beverages)
+
+Each item shows: image, name, short description, price, and allergen tags
+
+Optional category filters (Starters, Mains, Desserts, Drinks)
+
+Allergens Page:
+
+Displays allergens grouped by type (e.g., “Contains Nuts,” “Contains Gluten”)
+
+Clearly shows which dishes contain each allergen
+
+Simple, clean layout with readable typography
+
+Reservations Page:
+
+A form with fields: Name, Email, Phone, Date, Time, Guests
+
+Simple client-side validation
+
+Displays a “Reservation Submitted” confirmation message
+
+Contact Page:
+
+Restaurant address, phone number, and email
+
+Small contact form (Name, Email, Message)
+
+Embedded Google Maps iframe for location
+
+Styled consistently with the rest of the site
+
+Design Details:
+
+Warm, candle-lit aesthetic
+
+Smooth scrolling and soft shadow effects
+
+Hover animations for buttons and cards
+
+Reusable color and font classes in tailwind.config.js
+
+Deliverables:
+
+Fully functional React + Tailwind front-end project
+
+All routes and pages connected
+
+Components well-structured and commented
+
+Ready for deployment on Replit or static hosting
+
+Make the final result look professional, elegant, and inviting, like a cozy neighborhood restaurant website.
